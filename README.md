@@ -1,66 +1,60 @@
-# 🐱 Gác Mèo Nha Trang – Interactive Cat Community Platform
-
-**A self-developed web project combining cat community, online services, interactive games, virtual pet simulation, and educational content.**
+# 🐱 Gác Mèo Nha Trang
+### Interactive Cat Community & Digital Platform
 
 🌐 **Live Website:** https://gacmeonhatrang.netlify.app/
-
-## 📌 Project Overview
-
-Gác Mèo Nha Trang is a digital platform designed to connect cat lovers, support cat adoption and exchange, and provide useful cat care information.
-
-The project aims to create an engaging online experience through multiple integrated features.
-
-## ✨ Main Features
-
-### 🐾 Cat Community
-- Create posts with photos and videos.
-- Share cat adoption, selling, and exchange listings.
-- User authentication.
-- Like and comment functionality.
-- Post moderation and reporting interface.
-
-### 🎮 Interactive Cat Game
-- Browser-based mini game.
-- Keyboard and touch controls.
-- Score tracking and high scores.
-
-### 🐈 Virtual Cat Simulation
-- Adopt and name a virtual cat.
-- Feed, play with, bathe, and interact with the cat.
-- Virtual currency and reward system.
-- Browser-based data persistence.
-
-### 📚 Cat Breed Encyclopedia
-- Cat breed information.
-- Physical characteristics and behavior.
-- Genetics and coat colors.
-- Reference prices in Vietnam.
-
-### 💡 Educational Content
-- Vaccination and deworming.
-- Nutrition and health.
-- Cat care guides.
-- Responsible cat ownership.
-
-### 🤖 Customer Support Assistant
-- Automated responses based on available website information.
-- Helps visitors find relevant information.
-
-## 🎯 Project Goals
-
-- Build a useful digital community for cat lovers.
-- Improve online access to cat adoption and exchange information.
-- Combine educational content with interactive experiences.
-- Explore practical web development and digital product design.
-
-## 🛠️ Development
-
-This is an independently developed project by Phan Kien Tuong.
-
-**Live Demo:** https://gacmeonhatrang.netlify.app/
 
 **Developer:** Phan Kien Tuong
 
 ---
 
-*Built with creativity, curiosity, and a love for cats. 🐾*
+## 📌 About The Project
+
+Gác Mèo Nha Trang is a self-developed digital platform designed for cat lovers.
+
+The website combines an online cat community, cat information resources, interactive mini-games, virtual pet experiences, and customer support features.
+
+The goal is to create an accessible and engaging platform that connects people who love cats.
+
+## ✨ Main Features
+
+- 🐾 **Cat Community:** Share posts, photos, videos, and cat-related listings.
+- 🏠 **Cat Adoption & Exchange:** Support cat adoption, selling, and exchange activities.
+- 🎮 **Mini Games:** Interactive browser-based cat games.
+- 🐈 **Virtual Pet:** Adopt, name, feed, and interact with virtual cats.
+- 📚 **Cat Encyclopedia:** Explore cat breeds, characteristics, genetics, and care information.
+- 💡 **Cat Care Knowledge:** Educational content about nutrition, vaccination, and responsible pet ownership.
+- 🤖 **Support Assistant:** Help visitors find information about the platform and its services.
+
+## 🛠️ Technologies & Infrastructure
+
+### Netlify
+- Website deployment.
+- Web hosting.
+- Publishing and maintaining the live website.
+
+### Firebase
+- Backend infrastructure.
+- Multi-user application support.
+- Cloud-based data services.
+
+## 🎯 Project Objectives
+
+- Develop a practical digital platform for cat lovers.
+- Create an interactive online community.
+- Provide accessible cat care and breed information.
+- Explore the integration of frontend deployment and cloud backend services.
+- Build and maintain a real-world digital product.
+
+## 👨‍💻 Developer
+
+**Phan Kien Tuong**
+
+Independent digital project development, combining technology, AI-assisted workflows, and creative problem-solving.
+
+🌐 Website: https://gacmeonhatrang.netlify.app/
+
+🐙 GitHub: https://github.com/tuongpraoypk11-spec
+
+---
+
+*Built with creativity and a love for cats. 🐾*
